@@ -1,6 +1,77 @@
 {
   "projects": [
     {
+      "id": 18,
+      "name": "GIS Pertanahan Desa",
+      "projectType": "personal",
+      "image": "https://ik.imagekit.io/mafhi/portfolio/gis-pertanahan-desa.png",
+      "category": "GIS & Mapping",
+      "organization": "",
+      "period": "Nov 2026 - Dec 2026",
+      "description": "A multi-tenant GIS SaaS platform for documenting, mapping, and tracing village-level land tenure history, complete with spatial validation and ownership document management.",
+      "highlights": [
+        "Multi-tenant architecture with per-village data isolation, self-service onboarding, and role-based access control (super admin, village admin, operator, viewer)",
+        "Interactive land parcel mapping with MapLibre GL JS and PostGIS, including geometry validation, neighboring parcel detection, and multiple coordinate system support",
+        "Land tenure history, ownership document archive, and per-parcel audit trail in a single workflow",
+        "GeoJSON and CSV import/export, basemap registry, and Indonesian administrative region data integration from province to village"
+      ],
+      "tech": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "MapLibre GL JS",
+        "Laravel 13",
+        "PHP 8.3",
+        "Laravel Sanctum",
+        "Laravel Socialite",
+        "PostgreSQL 16",
+        "PostGIS 3.4",
+        "Docker"
+      ],
+      "links": {
+        "demo": "https://pertanahan.pemdestoolkit.web.id"
+      },
+      "is_pin": true,
+      "sort_order": 4
+    },
+    {
+      "id": 19,
+      "name": "Jejak Anggaran",
+      "projectType": "personal",
+      "image": "https://ik.imagekit.io/mafhi/portfolio/jejak-anggaran.png",
+      "category": "Government",
+      "organization": "",
+      "period": "Nov 2026",
+      "description": "A village budget realization monitoring application for recording expenses, verifying payment evidence, and presenting transparent analytical reports with an audit trail.",
+      "highlights": [
+        "Record budget realization by category, month, and recipient in a structured ledger",
+        "Payment evidence verification and document archive with object storage and secure download links",
+        "Analytics dashboard, monthly payment matrix, and PDF report export for village reporting needs",
+        "Role-based access control, member invitations, audit trail, and multi-village onboarding"
+      ],
+      "tech": [
+        "React 19",
+        "TypeScript",
+        "Vite 8",
+        "Tailwind CSS v4",
+        "Express",
+        "Firebase Authentication",
+        "Cloud Firestore",
+        "Cloudflare R2",
+        "Recharts",
+        "jsPDF",
+        "jsPDF-AutoTable",
+        "Motion",
+        "Lucide Icons"
+      ],
+      "links": {
+        "demo": "https://realisasi.pemdestoolkit.web.id"
+      },
+      "is_pin": false,
+      "sort_order": 12
+    },
+    {
       "id": 16,
       "name": "GeoVertex",
       "projectType": "personal",
@@ -65,7 +136,7 @@
         "Lucide Icons"
       ],
       "links": {
-        "demo": "https://generator-rab-rkpdes-apbdes.vercel.app/"
+        "demo": "https://rab.pemdestoolkit.web.id"
       },
       "is_pin": true,
       "sort_order": 3
@@ -358,8 +429,7 @@
         "Edge TTS API"
       ],
       "links": {
-        "demo": "https://ecp.mazafathi.com",
-        "source": "https://github.com/ferys2195/ecp-frontend"
+        "demo": "https://ecp.mazafathi.com"
       },
       "is_pin": true,
       "sort_order": 5

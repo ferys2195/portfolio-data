@@ -1,6 +1,77 @@
 {
   "projects": [
     {
+      "id": 18,
+      "name": "GIS Pertanahan Desa",
+      "projectType": "personal",
+      "image": "https://ik.imagekit.io/mafhi/portfolio/gis-pertanahan-desa.png",
+      "category": "GIS & Pemetaan",
+      "organization": "",
+      "period": "Nov 2026 - Des 2026",
+      "description": "Platform SaaS GIS multi-tenant untuk mendokumentasikan, memetakan, dan menelusuri riwayat penguasaan tanah di tingkat desa, lengkap dengan validasi spasial dan pengelolaan dokumen kepemilikan.",
+      "highlights": [
+        "Arsitektur multi-tenant dengan isolasi data antar desa, onboarding mandiri, dan kontrol akses berbasis peran (super admin, admin desa, operator, viewer)",
+        "Pemetaan bidang tanah interaktif dengan MapLibre GL JS dan PostGIS, termasuk validasi geometri, deteksi bidang tetangga, serta dukungan beberapa sistem koordinat",
+        "Pencatatan riwayat penguasaan tanah, arsip dokumen kepemilikan, dan jejak audit per bidang dalam satu alur kerja",
+        "Impor/ekspor GeoJSON dan CSV, registry basemap, serta integrasi data wilayah administratif Indonesia dari provinsi hingga desa"
+      ],
+      "tech": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "MapLibre GL JS",
+        "Laravel 13",
+        "PHP 8.3",
+        "Laravel Sanctum",
+        "Laravel Socialite",
+        "PostgreSQL 16",
+        "PostGIS 3.4",
+        "Docker"
+      ],
+      "links": {
+        "demo": "https://pertanahan.pemdestoolkit.web.id"
+      },
+      "is_pin": true,
+      "sort_order": 4
+    },
+    {
+      "id": 19,
+      "name": "Jejak Anggaran",
+      "projectType": "personal",
+      "image": "https://ik.imagekit.io/mafhi/portfolio/jejak-anggaran.png",
+      "category": "Pemerintahan",
+      "organization": "",
+      "period": "Nov 2026",
+      "description": "Aplikasi monitoring realisasi anggaran desa untuk mencatat pengeluaran, memverifikasi bukti pembayaran, dan menyajikan laporan analitik yang transparan dengan jejak audit.",
+      "highlights": [
+        "Pencatatan realisasi anggaran per kategori, bulan, dan penerima dalam ledger yang terstruktur",
+        "Verifikasi bukti pembayaran dan arsip dokumen dengan penyimpanan objek serta tautan unduhan aman",
+        "Dashboard analitik, matriks pembayaran bulanan, dan ekspor laporan PDF untuk kebutuhan pelaporan desa",
+        "Kontrol akses berbasis peran, undangan anggota, jejak audit, dan onboarding multi-desa"
+      ],
+      "tech": [
+        "React 19",
+        "TypeScript",
+        "Vite 8",
+        "Tailwind CSS v4",
+        "Express",
+        "Firebase Authentication",
+        "Cloud Firestore",
+        "Cloudflare R2",
+        "Recharts",
+        "jsPDF",
+        "jsPDF-AutoTable",
+        "Motion",
+        "Lucide Icons"
+      ],
+      "links": {
+        "demo": "https://realisasi.pemdestoolkit.web.id"
+      },
+      "is_pin": false,
+      "sort_order": 12
+    },
+    {
       "id": 16,
       "name": "GeoVertex",
       "projectType": "personal",
@@ -65,7 +136,7 @@
         "Lucide Icons"
       ],
       "links": {
-        "demo": "https://generator-rab-rkpdes-apbdes.vercel.app/"
+        "demo": "https://rab.pemdestoolkit.web.id"
       },
       "is_pin": true,
       "sort_order": 3
@@ -358,8 +429,7 @@
         "Edge TTS API"
       ],
       "links": {
-        "demo": "https://ecp.mazafathi.com",
-        "source": "https://github.com/ferys2195/ecp-frontend"
+        "demo": "https://ecp.mazafathi.com"
       },
       "is_pin": true,
       "sort_order": 5
