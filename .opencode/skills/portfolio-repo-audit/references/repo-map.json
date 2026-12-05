@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "owner": "ferys2195",
+  "lastAudit": "2026-12-05",
+  "notes": "Seed mapping for the portfolio audit skill. Keys are repository names in lowercase. status: confirmed | unconfirmed | related | excluded. Update this file after every audit so the next run does not re-review the same repositories.",
+  "repos": {
+    "geovertex": {
+      "projects": [16],
+      "status": "confirmed"
+    },
+    "generator-rab-rkpdes-apbdes": {
+      "projects": [17],
+      "status": "confirmed",
+      "note": "Repo privat; jangan pasang links.source."
+    },
+    "disdukcapil-prov-kalteng-2025": {
+      "projects": [1],
+      "status": "confirmed",
+      "note": "README: PPID Disdukcapil Provinsi Kalimantan Tengah."
+    },
+    "laravel-school-managament": {
+      "projects": [2],
+      "status": "confirmed"
+    },
+    "app-imam-syafii-sampit": {
+      "projects": [2],
+      "status": "confirmed",
+      "note": "README masih berjudul laravel-school-managament; kemungkinan salinan/front-end aplikasi sekolah."
+    },
+    "imamsyafiisampit.sch.id": {
+      "projects": [3],
+      "status": "confirmed"
+    },
+    "guru.imamsyafiisampit.sch.id": {
+      "projects": [3],
+      "status": "unconfirmed",
+      "note": "Portal guru. Putuskan apakah bagian dari project 3 atau project terpisah."
+    },
+    "parent.imamsyafiisampit.sch.id": {
+      "projects": [3],
+      "status": "unconfirmed",
+      "note": "Portal orang tua (ortu.imamsyafiisampit.sch.id). Putuskan apakah bagian dari project 3 atau project terpisah."
+    },
+    "isms-android": {
+      "projects": [],
+      "status": "unconfirmed",
+      "note": "Android WebView untuk Yayasan As-Sunnah Sampit, bukan Imam Syafii. Cek apakah project klien terpisah."
+    },
+    "web-dpmptsp-kotim": {
+      "projects": [6, 7],
+      "status": "unconfirmed",
+      "note": "Satu repo untuk dua entri portal DPMPTSP (asli dan rebuild). Konfirmasi pemetaan."
+    },
+    "sipesat-api": {
+      "projects": [],
+      "status": "unconfirmed",
+      "note": "REST API SiPeSat KPPBC Pratama Sampit; tidak cocok dengan organisasi project 4 (Disdukcapil)."
+    },
+    "pertanahan.pamalian.desa.id": {
+      "projects": [15],
+      "status": "confirmed",
+      "note": "homepage repo: https://persil.mazafathi.com"
+    },
+    "landsystem": {
+      "projects": [],
+      "status": "unconfirmed",
+      "note": "Kandidat aplikasi pertanahan desa; README masih TailAdmin Next.js template."
+    },
+    "saas-gis-pertanahan-desa": {
+      "projects": [18],
+      "status": "confirmed",
+      "note": "Platform SaaS multi-tenant; terpisah dari Persil Desa (project 15) yang merupakan deployment khusus Desa Pamalian."
+    },
+    "ecp-frontend": {
+      "projects": [14],
+      "status": "confirmed",
+      "note": "Repo privat. links.source pada project 14 harus dihapus."
+    },
+    "envelope-finance-app": {
+      "projects": [13],
+      "status": "confirmed"
+    },
+    "feryirawan.com": {
+      "projects": [9],
+      "status": "confirmed"
+    },
+    "gpx-tool": {
+      "projects": [10],
+      "status": "confirmed"
+    },
+    "sliding-puzzle-game": {
+      "projects": [11],
+      "status": "confirmed"
+    },
+    "simple-resume": {
+      "projects": [12],
+      "status": "confirmed"
+    },
+    "mazafathi.com": {
+      "projects": [],
+      "status": "unconfirmed",
+      "note": "Product hub mazafathi.com; kandidat project portfolio."
+    },
+    "mazafathi-gis": {
+      "projects": [],
+      "status": "unconfirmed"
+    },
+    "realisasi-desa": {
+      "projects": [19],
+      "status": "confirmed",
+      "note": "Nama produk: Jejak Anggaran."
+    },
+    "ai-pemdes": {
+      "projects": [],
+      "status": "unconfirmed"
+    },
+    "pemdestoolkit": {
+      "projects": [],
+      "status": "unconfirmed",
+      "note": "README: Next.js template. Pastikan ini produk, bukan starter."
+    },
+    "tools.mazafathi.com": {
+      "projects": [],
+      "status": "unconfirmed",
+      "note": "README: Astro Starter Kit. Pastikan ini situs tools, bukan starter."
+    },
+    "meubeler-web": {
+      "projects": [],
+      "status": "unconfirmed"
+    },
+    "profilin.net": {
+      "projects": [],
+      "status": "unconfirmed"
+    },
+    "pamalian-cup": {
+      "projects": [],
+      "status": "unconfirmed"
+    },
+    "ljkxmazafathi": {
+      "projects": [],
+      "status": "unconfirmed",
+      "note": "Draft usaha wifi voucheran."
+    },
+    "web-cek-pertanahan": {
+      "projects": [],
+      "status": "unconfirmed"
+    },
+    "portfolio-data": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Repo data portfolio (SSOT), bukan aplikasi yang ditampilkan."
+    },
+    "ferys2195": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Repo konfigurasi profil GitHub."
+    },
+    "mikhmonv3": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Fork proyek pihak lain."
+    },
+    "code-snippets": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Fork plugin WordPress."
+    },
+    "astro-design-system-docs-template": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Fork template/starter."
+    },
+    "gitignore": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Fork kumpulan template .gitignore."
+    },
+    "dropify": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Fork library pihak lain."
+    },
+    "webviewtopdf": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Fork tutorial Android."
+    },
+    "location-tracker-application": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Fork sample Android."
+    },
+    "dicoding-submission-react-expert": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Submission kelas Dicoding, bukan produk."
+    },
+    "personal-note-submission-dicoding-fundamental-react": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Submission kelas Dicoding."
+    },
+    "submission-penerapan-data-science": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Submission kelas Dicoding."
+    },
+    "belajar-pengembangan-machine-learning-dicoding": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Materi pembelajaran Dicoding."
+    },
+    "submission-menjadi-front-end-web-developer-expert-dicoding": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Submission kelas Dicoding."
+    },
+    "movie-catalogue": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Latihan CI/CD Dicoding."
+    },
+    "lawan-covid-submission-fundamental-font-end-web-development": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Submission kelas Dicoding."
+    },
+    "bike-sharing-analysis": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Proyek akhir kelas data science Dicoding."
+    },
+    "dataset": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Dataset pembelajaran, bukan aplikasi."
+    },
+    "strapi-nextjs-starter": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Starter/boilerplate."
+    },
+    "laravel-blog-boilerplate": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Boilerplate."
+    },
+    "laravel-graphql-docker": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Repo latihan Docker/GraphQL."
+    },
+    "android-push-notification-using-firebase": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Contoh pembelajaran Android."
+    },
+    "android-notes-app": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Contoh pembelajaran Android."
+    },
+    "android-kaaba-finder": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Contoh pembelajaran Android."
+    },
+    "android-simple-qrcode-scanner": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Contoh pembelajaran Android."
+    },
+    "android-recyclerview-viewbinding-example": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Contoh pembelajaran Android."
+    },
+    "android-uploadmultipleimageusingjson": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Contoh pembelajaran Android."
+    },
+    "recycleview-adapter-with-customview": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Contoh pembelajaran Android."
+    },
+    "karni": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Eksperimen desain antarmuka ecommerce pertama (legacy)."
+    },
+    "desitrihapsaristyle": {
+      "projects": [],
+      "status": "excluded",
+      "reason": "Eksperimen desain antarmuka (legacy)."
+    }
+  },
+  "projectHints": {
+    "4": "REST API & Government Web System (Disdukcapil Kalteng). Belum ada repo yang cocok; cari repo privat lain atau konfirmasi ke pengguna.",
+    "5": "Queue Management REST API (MPP Kotawaringin Timur). Belum ada repo yang cocok; cari repo privat lain atau konfirmasi ke pengguna.",
+    "6": "Public Information Web Portals (Rebuild) DPMPTSP Kotim. Kandidat repo: web-dpmptsp-kotim.",
+    "7": "Public Information Web Portals DPMPTSP Kotim. Kandidat repo: web-dpmptsp-kotim."
+  }
+}
