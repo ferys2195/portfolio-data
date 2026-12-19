@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
   "owner": "ferys2195",
-  "lastAudit": "2026-12-05",
+  "lastAudit": "2026-12-19",
   "notes": "Seed mapping for the portfolio audit skill. Keys are repository names in lowercase. status: confirmed | unconfirmed | related | excluded. Update this file after every audit so the next run does not re-review the same repositories.",
   "repos": {
+    "household-finance": {
+      "projects": [20],
+      "status": "confirmed",
+      "note": "Nama produk: BagiKas. Repo privat; jangan pasang links.source."
+    },
+    "skd-simulation": {
+      "projects": [21],
+      "status": "confirmed",
+      "note": "Repo privat; jangan pasang links.source."
+    },
     "geovertex": {
       "projects": [16],
       "status": "confirmed"
@@ -28,8 +38,9 @@
       "note": "README masih berjudul laravel-school-managament; kemungkinan salinan/front-end aplikasi sekolah."
     },
     "imamsyafiisampit.sch.id": {
-      "projects": [3],
-      "status": "confirmed"
+      "projects": [2],
+      "status": "related",
+      "note": "Company profile website dalam ekosistem Yayasan Imam Syafii Sampit; entri terpisah (project 3) dihapus agar fokus pada impact."
     },
     "guru.imamsyafiisampit.sch.id": {
       "projects": [3],
@@ -47,9 +58,9 @@
       "note": "Android WebView untuk Yayasan As-Sunnah Sampit, bukan Imam Syafii. Cek apakah project klien terpisah."
     },
     "web-dpmptsp-kotim": {
-      "projects": [6, 7],
-      "status": "unconfirmed",
-      "note": "Satu repo untuk dua entri portal DPMPTSP (asli dan rebuild). Konfirmasi pemetaan."
+      "projects": [],
+      "status": "excluded",
+      "reason": "Portal DPMPTSP lama (2019/2022) sudah diganti vendor baru; project 6 dan 7 dihapus dari portfolio."
     },
     "sipesat-api": {
       "projects": [],
@@ -81,20 +92,23 @@
       "status": "confirmed"
     },
     "feryirawan.com": {
-      "projects": [9],
-      "status": "confirmed"
+      "projects": [],
+      "status": "excluded",
+      "reason": "Website portfolio pribadi (meta); entri dihapus agar portfolio fokus pada impact."
     },
     "gpx-tool": {
       "projects": [10],
       "status": "confirmed"
     },
     "sliding-puzzle-game": {
-      "projects": [11],
-      "status": "confirmed"
+      "projects": [],
+      "status": "excluded",
+      "reason": "Eksperimen game/hiburan; entri dihapus agar portfolio fokus pada impact."
     },
     "simple-resume": {
-      "projects": [12],
-      "status": "confirmed"
+      "projects": [],
+      "status": "excluded",
+      "reason": "Website CV untuk melamar kerja; entri dihapus agar portfolio fokus pada impact."
     },
     "mazafathi.com": {
       "projects": [],
@@ -298,8 +312,6 @@
   },
   "projectHints": {
     "4": "REST API & Government Web System (Disdukcapil Kalteng). Belum ada repo yang cocok; cari repo privat lain atau konfirmasi ke pengguna.",
-    "5": "Queue Management REST API (MPP Kotawaringin Timur). Belum ada repo yang cocok; cari repo privat lain atau konfirmasi ke pengguna.",
-    "6": "Public Information Web Portals (Rebuild) DPMPTSP Kotim. Kandidat repo: web-dpmptsp-kotim.",
-    "7": "Public Information Web Portals DPMPTSP Kotim. Kandidat repo: web-dpmptsp-kotim."
+    "5": "Queue Management REST API (MPP Kotawaringin Timur). Belum ada repo yang cocok; cari repo privat lain atau konfirmasi ke pengguna."
   }
 }
