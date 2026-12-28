@@ -32,7 +32,7 @@
       "links": {
         "demo": "https://pertanahan.pemdestoolkit.web.id"
       },
-      "is_pin": true,
+      "is_pin": false,
       "sort_order": 4
     },
     {
@@ -188,7 +188,7 @@
         "React.js",
         "Tailwind CSS"
       ],
-      "is_pin": true,
+      "is_pin": false,
       "sort_order": 1
     },
     {
@@ -265,7 +265,7 @@
         "demo": "https://gpx-tool.mazafathi.com",
         "source": "https://github.com/ferys2195/gpx-tool"
       },
-      "is_pin": true,
+      "is_pin": false,
       "sort_order": 3
     },
     {
@@ -292,7 +292,7 @@
         "React Query",
         "Framer Motion"
       ],
-      "is_pin": true,
+      "is_pin": false,
       "sort_order": 4,
       "links": {
         "demo": "https://envelope.mazafathi.com"
@@ -324,7 +324,7 @@
       "links": {
         "demo": "https://ecp.mazafathi.com"
       },
-      "is_pin": true,
+      "is_pin": false,
       "sort_order": 5
     },
     {
@@ -353,7 +353,7 @@
         "OpenStreetMap",
         "GeoJSON"
       ],
-      "is_pin": true,
+      "is_pin": false,
       "sort_order": 9,
       "links": {
         "demo": "https://persil.mazafathi.com"
@@ -387,8 +387,8 @@
       "links": {
         "demo": "https://bagikas.mazafathi.com"
       },
-      "is_pin": false,
-      "sort_order": 13
+      "is_pin": true,
+      "sort_order": 1
     },
     {
       "id": 21,
