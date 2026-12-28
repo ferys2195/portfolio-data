@@ -12,16 +12,28 @@
       ]
     },
     {
-      "title": "Backend",
-      "skills": ["PHP", "Laravel", "REST API Development", "API Integration"]
+      "title": "AI Workflow",
+      "skills": [
+        "AI Agents",
+        "AI-Assisted Coding",
+        "LLM Integration",
+        "RAG"
+      ]
     },
     {
-      "title": "Database",
-      "skills": ["MySQL", "Database Design"]
+      "title": "Backend & Data",
+      "skills": [
+        "PHP",
+        "Laravel",
+        "REST API",
+        "API Integration",
+        "MySQL",
+        "Database Design"
+      ]
     },
     {
-      "title": "Deployment & Infrastructure",
-      "skills": ["Git", "Nginx", "Vercel", "Netlify", "Docker"]
+      "title": "Deployment & Tools",
+      "skills": ["Git", "Docker", "Nginx", "Vercel", "Netlify"]
     }
   ]
 }
